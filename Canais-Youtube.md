@@ -2,5 +2,5 @@
 
 [Blue Sol Energia Solar](https://www.youtube.com/user/bluesolenergy/search?query=curso) <br>
 [Potência Elétrica Solar](https://www.youtube.com/channel/UCUwYzyo0rSA0zEe_oWxXRdA) <br>
-[]() <br>
+[Eletricamente](https://www.youtube.com/watch?v=bAd66m3cFJ8) <br>
 []() <br>
