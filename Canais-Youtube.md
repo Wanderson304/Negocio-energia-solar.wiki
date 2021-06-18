@@ -6,3 +6,4 @@
 [EcoSolar Energias Renováveis](https://www.youtube.com/c/EcoSolarBr/playlists) <br>
 [Empreenda Solar](https://www.youtube.com/channel/UC4a28LyzU7OwCi4ks4QlYNw) <br>
 [CanalJMS Dicas](https://www.youtube.com/watch?v=cF7JSPd3w5g)
+[Energia com café](https://www.youtube.com/watch?v=HCLTXC0HMu0) <br>
