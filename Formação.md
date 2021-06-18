@@ -1,6 +1,7 @@
 **Formação**
 
 [Curso de Energia Solar](https://www.youtube.com/watch?v=ibjvlcaeAac&list=PLVb_r3fih8wbJtr6kRh2AkUYf24KoA1EL) <br>
+[Curso de Energia Solar Fotovoltaica](https://www.youtube.com/watch?v=fn6hKvZ5IxQ&list=PLMLaNOkUBHw2gW3Crnitnua5GWRIwZ-H6) <br>
 [Curso Grátis de Energia Solar: Sistemas Fotovoltaicos - Parte I](https://www.youtube.com/watch?v=2ErrRGzugYc&t=13s) <br>
 [Curso Grátis de Energia Solar: Sistemas Fotovoltaicos - Parte II](https://www.youtube.com/watch?v=XiuCPkqW0qw) <br> 
 [Curso Grátis de Energia Solar: Sistemas Fotovoltaicos - Parte III](https://www.youtube.com/watch?v=YykvfDb9kIE) <br>
