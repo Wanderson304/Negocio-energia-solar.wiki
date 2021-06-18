@@ -10,6 +10,7 @@
 
 [Montando Sua Própria Usina Solar](https://www.youtube.com/watch?v=Rn2J1qpYYas) <br>
 [Montar o Seu Negócio na Energia Solar](https://cafecomenergia.com.br/meunegocio/?ref=D15537429W&hsrc=eW91dHViZQ%3D%3D) <br>
+[Formação completa em energia SOlar](https://cafecomenergia.com.br/formacaocompleta/?ref=Y12990696H) <br>
 
 
 
