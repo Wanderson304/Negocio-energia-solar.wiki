@@ -1,0 +1,3 @@
+**Outros**
+
+[CURSO COMPLETO INSTALAÇÃO GERADOR SOLAR COM MICROINVERSOR - CINESHOP SOLAR](https://www.youtube.com/watch?v=YgHO04ZDEN8) <br>
